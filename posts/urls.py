@@ -8,10 +8,9 @@ from .views import (
 )
 
 urlpatterns = [
-    path('register/', RegisterAPIView.as_view()),
-    path('login/', LoginAPIView.as_view()),
-
-    path('', PostListCreateAPIView.as_view()),
-    path('<int:pk>/', PostDetailAPIView.as_view()),
-    path('<int:id>/comments/', CommentListCreateAPIView.as_view()),
+    path("register/", RegisterAPIView.as_view()),
+    path("login/", LoginAPIView.as_view()),
+    path("", PostListCreateAPIView.as_view()),
+    path("<int:pk>/", PostDetailAPIView.as_view()),
+    path("<int:id>/comments/", CommentListCreateAPIView.as_view()),
 ]

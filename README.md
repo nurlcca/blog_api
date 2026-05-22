@@ -19,7 +19,7 @@ redoc
 ## Run
 
 ```bash
-git clone YOUR_LINK
+git clone https://github.com/nurlcca/blog_api
 
 cd blog_api
 
